@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ma premier site web</title>
+</head>
+<body>
+<h1>Bonjour Terre!</h1>
+<p>Bienvenue sur ma site web!</p>
+</body>
+</html>
+
+<iframe src="https://www.ezemple.com" width="400"
+height="300 " ></iframe>
+
